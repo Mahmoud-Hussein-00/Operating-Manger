@@ -1,0 +1,210 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: "Calistoga", serif;
+    background-color: #222;
+    color:#fff;
+}
+.all{
+    width: 80%;
+    margin: auto;
+    position: relative;
+}
+
+h2{
+    margin: 20px;
+    font-size: 1.7em;
+    text-transform: uppercase;
+}
+.head p{
+    font-size: 1.4em;
+    margin-top: 10px;
+}
+.head{
+    text-align: center;
+}
+
+.inputs{
+    margin: 20px;
+}
+input{
+    outline: none;
+    margin: 8px;
+    padding: 10px 5px;
+    border: none;
+    border-radius: 4px;
+    width: 100%;
+    height: 40px;
+    background-color: #111;
+    color:#fff;
+    
+}
+input:focus{
+    background-color: #000;
+}
+.inputs .price input{
+    width: 20%;
+}
+.inputs .price small{
+    background-color: rgb(185, 6, 6);
+    padding: 5px 2px;
+    border-radius: 4px;
+    user-select: none;
+}
+.inputs .price small::before{
+    content: "Total: ";
+}
+.inputs select{
+    outline: none;
+    margin: 8px;
+    padding: 10px 5px;
+    border: none;
+    border-radius: 4px;
+    width: 100%;
+    height: 40px;
+    background-color: #111;
+    color:#fff;
+    
+}
+.t::after{
+    content: "%";
+    position: absolute;
+    top: 180px; 
+    right:39%;
+    font-size: 12px;
+    opacity: 0.3;
+}
+
+button{
+    outline: none;
+    margin: 8px;
+    padding: 10px 5px;
+    border: none;
+    border-radius: 20px;
+    width: 100%;
+    height: 40px;
+    background-color: #053e80 ;
+    color:#fff;
+    transition: 0.5s;
+    font-size: 17px;
+    user-select: none;
+}
+button:hover{
+    background-color: #052e5c;
+    letter-spacing: 1.6px;
+}
+.Search{
+    display: flex;
+}
+.Search select{
+    width: 20%;
+}
+
+table{
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+    padding: 10px;
+}
+table thead td{
+    text-transform: uppercase;
+    padding-bottom: 20px;
+    user-select: none;
+}
+table tbody td button{
+    width: 95%;
+}
+table tbody td button:hover{
+    letter-spacing: normal;
+}
+.hidden{
+    display: none;
+}
+
+@media(max-width:775px){
+    .inputs .price small{
+        margin-left: 10px;
+    }
+    #count{
+        margin-top:20px;
+    }
+}
+@media (max-width: 768px) {
+        
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    thead {
+        display: none; 
+    }
+
+    tbody, tr, td {
+        display: block;
+        width: 100%;
+    }
+
+    tr {
+        margin-bottom: 20px; 
+        border-bottom: 1px solid #333; 
+    }
+
+    td {
+        text-align: right;
+        padding: 10px;
+        position: relative;
+    }
+
+    td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 0;
+        text-align: left;
+        font-weight: bold;
+    }
+    .t::after{
+        top:179px;
+    }
+    button:hover {
+        background-color: initial;
+        letter-spacing: normal; 
+    }
+}
+
+@media (max-width: 530px){
+    .t::after{
+        right: 33%;
+
+    }
+}
+
+
+@media (max-width: 490px){
+    .all{
+        width: 90%;
+    }
+    .t::after{
+        top:171px;
+    }
+    h2{
+        font-size: 1.5em;
+    }
+    .head p{
+        font-size: 1.2em;
+    }
+}
+
+@media (max-width: 372px){
+    .t::after{
+        top:168px;
+        right: 100px;
+    }
+    .head p{
+        font-size: 1em;
+    }
+}

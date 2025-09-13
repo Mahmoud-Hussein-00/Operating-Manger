@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Calistoga&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <div class="all">
+
+        <div class="head">
+            <h2>Operating Manger</h2>
+            <p>to Organize of Operating Management</p>
+        </div>
+
+        <div class="inputs">
+            
+            <input type="text" placeholder="Name" id="name">
+
+            <div class="price">
+                <input oninput="get_total()" type="number" placeholder="Price" id="price" step="100" min="0">
+                <input oninput="get_total()" type="number" placeholder="Incentive" id="incentive" step="100" min="0">
+                    <span class="t">
+                <input oninput="get_total()" type="number" placeholder="Tex" id="tex" max="100" min="0">
+                    </span>
+                <input oninput="get_total()" type="number" placeholder="Discount" id="discount" step="10" min="0">
+                <small id="total"></small>
+            </div>
+
+            <input type="number" placeholder="Count" id="count" max="10" min="0">
+
+            <select id="select_dender">
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+            <button class="creat">Create</button>
+
+            <div onclick="get()" class="Search">
+                <input onkeyup="Search(this.value)" type="search" placeholder="Search By Name" id="search">
+                <select id="select_search">
+                    <option>Search By Name</option>
+                    <option>Search By ID</option>
+                </select>
+            </div>
+
+                <button class="search">Finsh Search</button>
+
+                <button class="delete_all"></button>
+
+            </div>
+
+            <table>
+                <thead>
+                <tr>
+                    <td>Id</td>
+                    <td>Name</td>
+                    <td>Price</td>
+                    <td>Incentive</td>
+                    <td>Tex</td>
+                    <td>Discount</td>
+                    <td>Total</td>
+                    <td>Gender</td>
+                    <td>Update</td>
+                    <td>Delete</td>
+                    </tr>
+                </thead>
+                <tbody id="tbody">
+                    <!-- <tr>
+                        <td>1</td>
+                        <td>Mahmoud Hussein</td>
+                        <td>17000</td>
+                        <td>500</td>
+                        <td>15%</td>
+                        <td>600</td>
+                        <td>16850</td>
+                        <td>Male</td>
+                        <td><button class="update">Update</button></td>
+                        <td><button class="delete">Delete</button></td>
+                    </tr> -->
+
+                </tbody>
+            </table>
+
+        </div>
+
+</div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
